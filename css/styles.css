@@ -1,0 +1,108 @@
+/* ACT Exercise 1 — Light the Bulb
+   Styles moved out of the HTML into this file. */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+  background-color: #f4f6f8;
+  color: #222;
+  transition: background-color 0.4s ease;
+}
+
+/* Extra interactive touch: warm, glowing room background when the bulb is ON */
+body.lit {
+  background-color: #fff6d8;
+}
+
+h2 {
+  color: #2c3e50;
+}
+
+p {
+  line-height: 1.5;
+  color: #444;
+}
+
+code {
+  background: #e8edf2;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+/* On / OFF status pill */
+.status {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+}
+.status.off {
+  background: #dfe4e9;
+  color: #5a6672;
+}
+.status.on {
+  background: #ffe600;
+  color: #6b5300;
+}
+
+/* Bulb frame with a soft glow when lit */
+.bulb-wrap {
+  margin: 25px auto;
+  padding: 18px;
+  border-radius: 18px;
+  background: #fff;
+  display: inline-block;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+}
+body.lit .bulb-wrap {
+  box-shadow: 0 0 45px 12px rgba(255, 214, 0, 0.55);
+}
+.bulb-wrap img {
+  display: block;
+  margin: 0 auto;
+}
+
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+button:hover {
+  background-color: #2980b9;
+}
+button:active {
+  background-color: #1c5d8c;
+  transform: scale(0.97);
+}
+button.toggle {
+  background-color: #f39c12;
+}
+button.toggle:hover {
+  background-color: #d68910;
+}
+
+.hint {
+  margin-top: 22px;
+  font-size: 13px;
+  color: #7a8693;
+}
+kbd {
+  background: #e8edf2;
+  border: 1px solid #c8d2dc;
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-family: inherit;
+}
