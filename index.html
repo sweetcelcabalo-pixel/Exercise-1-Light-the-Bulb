@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ACT Exercise 1 - Light the Bulb: What Can JavaScript Do?">
+  <title>ACT Exercise 1 | Light the Bulb</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="card">
+    <h2>What Can JavaScript Do?</h2>
+    <p>JavaScript can change HTML attribute values.</p>
+    <p>In this case JavaScript changes the value of the <code>src</code> (source) attribute of an image.</p>
+
+    <p id="status" class="status off" aria-live="polite">Light is OFF</p>
+
+    <figure class="bulb-wrap">
+      <img id="myImage" src="assets/images/bulb-off.svg" alt="Light bulb, currently off" width="100">
+    </figure>
+
+    <div class="controls">
+      <button id="btn-on" type="button">Turn on the light</button>
+      <button id="btn-toggle" type="button" class="toggle">Toggle Light</button>
+      <button id="btn-off" type="button">Turn off the light</button>
+    </div>
+
+    <p class="hint">Tip: press the <kbd>L</kbd> key to toggle the light on / off.</p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
